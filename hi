@@ -1,0 +1,65 @@
+[SCENE: ONSTARTUP]
+It's 202X...
+Somehow the letters are alive.
+But the legends say that the letters are harmless.
+Except [RED:Q].
+
+[SCENE: INTRO]
+[Q GREET]
+Hello, It's me [YELLOW:Q].
+[YELLOW:Q] the [YELLOW:letter]!
+[Q NORMAL]
+Hmm... It sems you're new to the [GREEN:Letterverse], aren't you?
+Gosh, you must be so confused...
+Someone got to teach you [CYAN:how things around here]!
+I guess little old me [SELF: Q] will have to do.
+Are you ready? Here we go!
+[BATTLESCENE START]
+[Q NORMAL]
+See that [BLUE:circle]? That is the... uh, forget about that, anyhow it's your essential [GREY:is it?]
+However it starts of [BOLD:weak], but can grow [BOLD:strong] if you gain a lot of [YELLOW:DT].
+What does [YELLOW:DT] stand for? Why it's Determination of course! [SELF:Am I referencing Undertale or anything?]
+You want some determination? Don't worry, I'll share some with you!
+[Q SMILE]
+Down here, determination is shared through... Little white... "Ellipses of hope!"
+Move around! Get as many as you can!
+[IF DODGE BULLET]
+	[Q BRUH]
+	Hey [PLAYER], you missed them
+	Let's try again, okay?
+	[Q NORMAL]
+	[IF DODGE BULLET]
+		[Q ANGRY]
+		Is this a joke? Are you braindead?
+		RUN, INTO, THE, BULLETS!!!
+		uh... i meant Ellipses of hope!
+		[IF DODGE BULLET]
+			[Q CRAZY]
+			[SHAKE: You know what's going on here. Don't you?]
+			[SHAKE: You just wanted to see me suffer.]
+[IF TOUCH BULLET]
+	[Q CRAZY]
+	Oh you mighty idiot!
+	In this world, not only it's kill or be killed but exterminated by Q.
+[SURROUND PLAYER BY BULLET]
+[BIG: Die.]
+[Q EVILLAUGH]
+[IF TOUCH BULLET]
+	[SET PLAYERHEALTH MAX]
+	[Q ANGRY]
+	[Q HIT BY FIRE]
+	Ack!
+[W ENTER]
+[W WORRIED]
+Oh what a terrible letter, torturing such a poor, innocent player...
+Ah, do not be afraid.
+[W GREET]
+I am [YELLOW:W], the caretaker of the Letterverse.
+[W NORMAL]
+To be honest, I pass through this place every day to see if anyone has entered by a random teleporter.
+You are the first to come here in a long time, [PLAYER].
+Come! I will guide you through the [CYAN:first map.]
+[BATTLESCENE END]
+[W GUIDING]
+This way!
+
